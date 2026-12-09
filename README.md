@@ -1,4 +1,5 @@
 # Incident IQ + GTM + QuoteLens
+[![CI](https://github.com/k-kj0/incident-iq/actions/workflows/ci.yml/badge.svg)](https://github.com/k-kj0/incident-iq/actions/workflows/ci.yml) [![k8s smoke test](https://github.com/k-kj0/incident-iq/actions/workflows/k8s.yml/badge.svg)](https://github.com/k-kj0/incident-iq/actions/workflows/k8s.yml)
 
 One FastAPI + PostgreSQL codebase with three projects on it:
 
